@@ -1,0 +1,31 @@
+a.card {
+    display: flex; 
+    flex-direction: column;
+    justify-content: baseline;
+    align-items: center;
+    background-color: #9ad04c;
+    border-radius: 1vh;
+    border-width: 1px;
+    border-color: darkslategrey;
+    height: 20vh;
+    padding: 10px 10px;
+    padding-top: 20px;
+    margin-left: 10px;
+    text-align: justify;
+    width: 300px
+    
+
+}
+
+a.card:hover {
+    height: 22vh;
+    width: 350px;
+    border-width: 2px;
+    border-color: black;
+}
+
+h1.card-title {
+    font-family: 'CustomFont', sans-serif;
+    font-weight: bold;
+    font-size: 2rem;
+}

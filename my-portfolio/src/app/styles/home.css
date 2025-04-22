@@ -1,0 +1,13 @@
+section.header {
+    display: flex;
+    width: 100%;
+    font-family: 'CustomFont', sans-serif;
+}
+
+div.home {
+    display: flex;
+    font-family: 'CustomFont', sans-serif;
+    background-color: white;
+    flex-direction: column;
+    margin: 20px;
+}

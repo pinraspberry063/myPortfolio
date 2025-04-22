@@ -1,0 +1,38 @@
+div.main{
+    display: flex;
+    justify-items: center;
+    align-content: flex-start;
+    flex-direction: column;
+    margin-left: 32vh;
+    margin-top: 50px;
+   
+    
+}
+
+div.profile{
+    display: flex;
+    border-radius: 20rem;
+    border-width: 2;
+    border-color: black;
+    background-color: pink;
+    height: 20vh;
+    width: 20vh;
+}
+
+h1.name {
+    font-family: "CustomFont", sans-serif;
+    font-size: 5rem;
+    color: black;
+    font-weight: 300;
+    margin-left: 30px;
+    align-self: flex-start;
+}
+
+h2.title{
+    font-family: "CustomFont", sans-serif;
+    font-size: 3rem;
+    color: black;
+    font-weight: 300;
+    margin-left: 30px;
+    
+}
